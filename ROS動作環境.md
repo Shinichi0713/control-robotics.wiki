@@ -52,6 +52,7 @@ Jazzy Jalisco | Ubuntu 24.04 LTS
 </li>
 </ol>
 <hr>
-
+<p>もし希望があれば、この環境構築手順を<strong>UbuntuのインストールからROS 2起動までの初心者用セットアップガイド</strong>として、コマンド付きでまとめられます。<br>
+それを使えば最短1日でROSを動かせる状態にできます。</p></body></html><!--EndFragment-->
 </body>
 </html>
